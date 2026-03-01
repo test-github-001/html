@@ -1,0 +1,20 @@
+#main-slider {
+    width: 100vw;
+    height: 25vw;
+    background-color: #0094b6;
+    position: relative;
+}
+
+#main-slider img {
+    width: 100vw;
+    height: 25vw;
+    position: absolute;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+.move-left {
+    transform: translateX(-100%)
+}
